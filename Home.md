@@ -1,6 +1,6 @@
 Welcome to the blog wiki!
 
 
-* JavaScript
-* JAVA
-* 其他
+* [JavaScript](javascript)
+* [JAVA](java)
+* [其他](others)
